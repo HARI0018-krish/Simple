@@ -1,3 +1,3 @@
 # Simple
 Bus 
-sum=add
+sum=simple
